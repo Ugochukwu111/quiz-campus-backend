@@ -22,7 +22,8 @@ const transporter = nodemailer.createTransport({
 
 // ✅ 1. Setup CORS FIRST — before anything else
 app.use(cors({
-   origin: ['https://quiz-campus.vercel.app'],
+   origin: [ 'http://localhost:3000',
+  'http://127.0.0.1:5501','https://quiz-campus.vercel.app'],
    methods: ['GET','POST','PUT','DELETE'],
   credentials: true,
     allowedHeaders: ['Content-Type', 'Authorization'],
